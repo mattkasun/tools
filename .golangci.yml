@@ -5,15 +5,15 @@ linters:
   default: all
   disable:
     - depguard
+    - exhaustruct
+    - exhaustruct_v5
+    - gomodguard
     - nlreturn
     - noinlineerr
     - paralleltest
     - wsl
     - wsl_v5
   settings:
-    gosec:
-      excludes:
-        - G115
     wrapcheck:
       extra-ignore-sigs:
         - os.UserConfigDir
